@@ -1,51 +1,81 @@
 /* Typography */
+:root {
+  --font-ui: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Merriweather", Georgia, "Times New Roman", serif;
+  --font-mono: "Noto Sans Mono", "Courier New", Courier, monospace;
+}
+
 body {
-  font-family: "Lora", Georgia, "Times New Roman", serif;
+  font-family: var(--font-ui);
   font-size: 18px;
   line-height: 1.6;
   word-break: break-word;
   background: var(--theme);
 }
 
-/* content */
-.first-entry .entry-header h1 {
-  font-family: "Lora", Georgia, serif;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.post-title,
+.first-entry .entry-header h1,
+.entry-header h2 {
+  font-family: var(--font-ui);
 }
-.first-entry .entry-content {
-  font-family: "Lora", Georgia, serif;
+
+/* content */
+.first-entry .entry-content,
+.entry-content {
+  font-family: var(--font-serif);
   font-size: 1.1rem;
-  line-height: 1.8rem;
+  line-height: 1.7rem;
+  font-weight: 400;
 }
 
 .post-content {
-  font-family: "Lora", Georgia, serif;
-  font-size: 1.1rem;
-  line-height: 1.65rem;
-  font-weight: lighter;
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  line-height: 1.7rem;
+  font-weight: 400;
+}
+
+.post-content h1,
+.post-content h2,
+.post-content h3,
+.post-content h4,
+.post-content h5,
+.post-content h6 {
+  font-family: var(--font-ui);
+  font-weight: 700;
 }
 
 code,
 pre,
 .highlight code,
 .post-content code {
-  font-family: "Noto Sans Mono", "Courier New", Courier, monospace;
+  font-family: var(--font-mono);
   font-weight: 500;
 }
 
 /* footer */
 .footer,
 .top-link {
+  font-family: var(--font-ui);
   font-size: 14px;
   color: var(--secondary);
 }
 
 /* logo */
 .logo a {
+  font-family: var(--font-ui);
   font-size: 26px;
 }
 
 /* menu */
 #menu a {
+  font-family: var(--font-ui);
   font-size: 18px;
 }
 
